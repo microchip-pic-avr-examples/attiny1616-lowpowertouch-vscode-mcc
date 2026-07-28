@@ -4,7 +4,7 @@
     "content": {
         "metaDataVersion": "1.3.0",
         "name": "com.microchip.mcu.vscode.project.attiny1616-lowpowertouch-vscode-mcc",
-        "version": "1.0.0",
+        "version": "1.0.1",
         "displayName": "Low power touch using ATTINY1616 Microcontroller",
         "projectName": "attiny1616-lowpowertouch-vscode-mcc",
         "shortDescription": "This example demonstrates how to create a low power touch application with ATTINY1616 using melody in visual studio code.",
